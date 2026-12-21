@@ -28,7 +28,23 @@ h2{font-size:32px;margin-bottom:22px}
 footer{background:#101d32;color:#d2d9e4;padding:35px 9%;text-align:center}
 a{color:inherit}
 @media(max-width:600px){header{padding:18px 6%;}nav a{margin-left:9px;font-size:12px}.hero{padding:75px 7%}section{padding:55px 7%}}
-</style>
+.hero-content {
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:35px;
+}
+.hero-text {flex:1;}
+.hero-photo {flex:0 0 300px;}
+.hero-photo img {
+width:100%;
+border-radius:12px;
+display:block;
+}
+@media(max-width:600px) {
+.hero-content {flex-direction:column-reverse;}
+.hero-photo {width:100%;max-width:280px;flex:auto;}
+}</style>
 </head>
 <body>
 <header>
@@ -43,10 +59,18 @@ a{color:inherit}
 
 <main>
 <div class="hero">
-<small>Business Analysis · International Business</small>
-<h1>Rajashekar<br>Pannala</h1>
-<p>Business and operations professional with experience in international trade, export documentation and supply chain coordination.</p>
-<a class="btn" href="#about">Explore My Profile</a>
+  <div class="hero-content">
+    <div class="hero-text">
+      <small>BUSINESS ANALYSIS · INTERNATIONAL BUSINESS</small>
+      <h1>Rajashekar<br>Pannala</h1>
+      <p>Business and operations professional with experience in international trade, export documentation and supply chain coordination.</p>
+      <a class="btn" href="#about">Explore My Profile</a>
+    </div>
+    <div class="hero-photo">
+      <img src="rajashekar-profile-1.jpg"
+           alt="Rajashekar Pannala">
+    </div>
+  </div>
 </div>
 
 <section id="about">
